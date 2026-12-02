@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thiruvananthapuram Urban Land-Cover Change | Spatial Analysis Portfolio</title><style>
+:root{--ink:#17232d;--muted:#5d6b75;--accent:#176b63;--paper:#f5f7f6;--line:#dce4e1}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 Arial, sans-serif}
+header{background:#173b3b;color:white;padding:48px 7vw 42px}header p{max-width:850px;color:#d8e8e4}
+main{max-width:1050px;margin:34px auto;padding:0 22px}.eyebrow{text-transform:uppercase;letter-spacing:.12em;font-size:.78rem;color:#a9d5c9;font-weight:bold}
+h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.12;margin:.4rem 0}h2{margin-top:34px;font-size:1.45rem}
+.card{background:white;border:1px solid var(--line);border-radius:14px;padding:24px;margin:18px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.stat{background:#edf4f1;border-radius:10px;padding:17px}.stat strong{display:block;font-size:1.45rem;color:var(--accent)}
+.muted{color:var(--muted)}.tag{display:inline-block;background:#e5f0ed;color:#175b53;padding:5px 10px;border-radius:99px;margin:4px 5px 4px 0;font-size:.86rem}
+a{color:#12645b;font-weight:600}.mapframe{width:100%;height:680px;border:1px solid var(--line);border-radius:12px;background:white}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin:16px 0}.button{display:inline-block;background:var(--accent);color:white;text-decoration:none;padding:10px 16px;border-radius:8px}.button.secondary{background:white;color:var(--accent);border:1px solid var(--accent)}
+footer{max-width:1050px;margin:30px auto;padding:20px 22px 40px;color:var(--muted);border-top:1px solid var(--line)}
+@media(max-width:650px){header{padding:34px 22px}.card{padding:18px}.mapframe{height:560px}}
+</style></head><body>
+<header><div class="eyebrow">MPP · IIT Tirupati · Spatial Analysis Portfolio</div>
+<h1>Thiruvananthapuram Urban Land-Cover Change</h1><p>An annual land-cover assessment using Google Earth Engine and Dynamic World V1, 2018–2025.</p></header><main>
+<div class="card"><h2>Project overview</h2><p>This project examines changes in built-up and tree-class areas within Thiruvananthapuram Municipal Corporation between 2018 and 2025. Annual modal land-cover composites are used to compare the spatial distribution of selected land-cover classes over time.</p></div>
+
+<div class="card"><h2>Data and study area</h2><p>The study uses the Thiruvananthapuram Municipal Corporation boundary and the Google Earth Engine Dynamic World V1 land-cover dataset. Annual modal composites were generated for 2018–2025 using the available image collection.</p><p>Dynamic World class 6 was used to represent built-up land, while class 1 was used to represent trees.</p></div>
+<div class="card"><h2>Key findings: 2018–2025</h2><div class="grid">
+<div class="stat"><strong>+12.43 km²</strong>estimated built-up area change</div>
+<div class="stat"><strong>+7.87%</strong>change in built-up area</div>
+<div class="stat"><strong>−10.87 km²</strong>estimated tree-cover area change</div>
+<div class="stat"><strong>−24.82%</strong>change in tree-cover area</div></div>
+<p>Built-up area increased from approximately 157.83 km² in 2018 to 170.25 km² in 2025. Tree-class area decreased from approximately 43.79 km² to 32.92 km² over the same period.</p></div>
+<div class="card"><h2>Methodology</h2><ol><li>Selected the municipal boundary as the study-area mask.</li><li>Filtered Dynamic World V1 imagery for 2018–2025.</li><li>Created annual modal land-cover composites.</li><li>Extracted built-up and tree classes for each year.</li><li>Estimated class areas using pixel-area calculations and reduction within the municipal boundary.</li><li>Presented annual layers in an interactive Folium map with a year slider.</li></ol></div>
+<div class="card"><h2>Tools and technologies</h2><span class="tag">Google Earth Engine</span><span class="tag">Dynamic World V1</span><span class="tag">Python</span><span class="tag">Folium</span><span class="tag">Remote sensing</span><span class="tag">GIS</span>
+<h2>Interpretation and limitations</h2><p>The estimates suggest an increase in mapped built-up area alongside a decline in the area classified as trees. These are classification-derived estimates from annual modal composites, not ground-verified measurements. Results should therefore be interpreted with awareness of classification uncertainty, image availability and the limitations of annual modal compositing.</p></div>
+
+<h2>Interactive map</h2><p class="muted">Explore the map below. Use the controls within the map to inspect locations or annual layers.</p>
+<div class="actions"><a class="button" href="Thiruvananthapuram_Interactive_Landcover.html" target="_blank" rel="noopener">Open interactive map in a new tab</a>
+<a class="button secondary" href="index.html">Back to portfolio homepage</a></div>
+<iframe class="mapframe" src="Thiruvananthapuram_Interactive_Landcover.html" title="Thiruvananthapuram Urban Land-Cover Change interactive map" loading="lazy"></iframe>
+</main><footer>Academic project portfolio · IIT Tirupati</footer></body></html>
