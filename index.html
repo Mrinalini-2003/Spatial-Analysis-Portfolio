@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -5,154 +6,517 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="Mrinalini Menon's GIS and spatial analysis portfolio featuring campus waste-bin mapping and urban land-cover change analysis in Thiruvananthapuram.">
 <title>Spatial Analysis Portfolio | Mrinalini Menon</title>
+
 <style>
-:root{--ink:#182c32;--muted:#5d6c70;--paper:#f5f7f5;--card:#fff;--green:#236b55;--line:#dce5df;--pale:#e8f0eb}
-*{box-sizing:border-box} body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 Arial,Helvetica,sans-serif}
-header{background:#172f38;color:white;padding:64px 22px 58px}
-.wrap{max-width:1050px;margin:auto;padding:0 22px}
-.eyebrow{text-transform:uppercase;letter-spacing:.16em;font-size:12px;color:#b7d4c7;font-weight:bold}
-h1{font-size:clamp(32px,5vw,54px);line-height:1.1;max-width:780px;margin:16px 0}
-header p{max-width:720px;color:#d8e4e0;font-size:18px}
-.meta{margin-top:26px;color:#b7d4c7;font-size:13px;letter-spacing:.04em}
-main{padding:42px 0 70px}
-.intro{max-width:780px;margin-bottom:34px}
-h2{font-size:27px;margin:0 0 12px}
-h3{font-size:21px;margin:0 0 8px}
-p{margin:8px 0 14px}.muted{color:var(--muted)}
-.project{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:28px;margin:22px 0;box-shadow:0 5px 18px rgba(20,45,38,.045)}
-.project-head{display:flex;gap:18px;align-items:flex-start;justify-content:space-between;flex-wrap:wrap}
-.number{font-size:12px;font-weight:bold;letter-spacing:.12em;color:var(--green)}
-.tagrow{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
-.tag{background:var(--pale);color:#285b49;border-radius:30px;padding:5px 11px;font-size:12px;font-weight:bold}
-a{color:var(--green);font-weight:bold}
-.button{display:inline-block;background:var(--green);color:white;text-decoration:none;padding:11px 17px;border-radius:8px;margin:8px 0 4px}
-.button:hover{background:#174c3b}
-.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:20px}
-.panel{background:#f7faf8;border:1px solid var(--line);border-radius:11px;padding:17px}
-ul{padding-left:20px;margin:8px 0}li{margin:5px 0}
-.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:20px 0}
-.stat{border:1px solid var(--line);border-radius:11px;padding:16px;background:#fbfdfb}
-.stat strong{display:block;font-size:28px;line-height:1.2;color:var(--green)}
-.stat span{font-size:12px;color:var(--muted)}
-table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14px}
-th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line)}
-th{background:#f1f6f2}
-.note{font-size:13px;color:var(--muted);background:#f7faf8;border-left:3px solid #91b8a4;padding:12px 15px;margin-top:16px}
-footer{border-top:1px solid var(--line);padding:24px 0 38px;color:var(--muted);font-size:13px}
-@media(max-width:650px){.cols{grid-template-columns:1fr}.project{padding:20px}.stats{grid-template-columns:1fr 1fr}}
+:root {
+  --ink:#182c32;
+  --muted:#5d6c70;
+  --paper:#f5f7f5;
+  --card:#fff;
+  --green:#236b55;
+  --line:#dce5df;
+  --pale:#e8f0eb;
+}
+
+* {
+  box-sizing:border-box;
+}
+
+body {
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font:16px/1.65 Arial,Helvetica,sans-serif;
+}
+
+header {
+  background:#172f38;
+  color:white;
+  padding:64px 22px 58px;
+}
+
+.wrap {
+  max-width:1050px;
+  margin:auto;
+  padding:0 22px;
+}
+
+.eyebrow {
+  text-transform:uppercase;
+  letter-spacing:.16em;
+  font-size:12px;
+  color:#b7d4c7;
+  font-weight:bold;
+}
+
+h1 {
+  font-size:clamp(32px,5vw,54px);
+  line-height:1.1;
+  max-width:780px;
+  margin:16px 0;
+}
+
+header p {
+  max-width:720px;
+  color:#d8e4e0;
+  font-size:18px;
+}
+
+.meta {
+  margin-top:26px;
+  color:#b7d4c7;
+  font-size:13px;
+  letter-spacing:.04em;
+}
+
+main {
+  padding:42px 0 70px;
+}
+
+.intro {
+  max-width:780px;
+  margin-bottom:34px;
+}
+
+h2 {
+  font-size:27px;
+  margin:0 0 12px;
+}
+
+h3 {
+  font-size:21px;
+  margin:0 0 8px;
+}
+
+p {
+  margin:8px 0 14px;
+}
+
+.muted {
+  color:var(--muted);
+}
+
+.project {
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:16px;
+  padding:28px;
+  margin:22px 0;
+  box-shadow:0 5px 18px rgba(20,45,38,.045);
+}
+
+.project-head {
+  display:flex;
+  gap:18px;
+  align-items:flex-start;
+  justify-content:space-between;
+  flex-wrap:wrap;
+}
+
+.number {
+  font-size:12px;
+  font-weight:bold;
+  letter-spacing:.12em;
+  color:var(--green);
+}
+
+.tagrow {
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  margin:16px 0;
+}
+
+.tag {
+  background:var(--pale);
+  color:#285b49;
+  border-radius:30px;
+  padding:5px 11px;
+  font-size:12px;
+  font-weight:bold;
+}
+
+a {
+  color:var(--green);
+  font-weight:bold;
+}
+
+.button {
+  display:inline-block;
+  background:var(--green);
+  color:white;
+  text-decoration:none;
+  padding:11px 17px;
+  border-radius:8px;
+  margin:8px 0 4px;
+}
+
+.button:hover {
+  background:#174c3b;
+}
+
+.cols {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:18px;
+  margin-top:20px;
+}
+
+.panel {
+  background:#f7faf8;
+  border:1px solid var(--line);
+  border-radius:11px;
+  padding:17px;
+}
+
+ul {
+  padding-left:20px;
+  margin:8px 0;
+}
+
+li {
+  margin:5px 0;
+}
+
+.stats {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:12px;
+  margin:20px 0;
+}
+
+.stat {
+  border:1px solid var(--line);
+  border-radius:11px;
+  padding:16px;
+  background:#fbfdfb;
+}
+
+.stat strong {
+  display:block;
+  font-size:28px;
+  line-height:1.2;
+  color:var(--green);
+}
+
+.stat span {
+  font-size:12px;
+  color:var(--muted);
+}
+
+table {
+  width:100%;
+  border-collapse:collapse;
+  margin:14px 0;
+  font-size:14px;
+}
+
+th,td {
+  text-align:left;
+  padding:9px 10px;
+  border-bottom:1px solid var(--line);
+}
+
+th {
+  background:#f1f6f2;
+}
+
+.note {
+  font-size:13px;
+  color:var(--muted);
+  background:#f7faf8;
+  border-left:3px solid #91b8a4;
+  padding:12px 15px;
+  margin-top:16px;
+}
+
+footer {
+  border-top:1px solid var(--line);
+  padding:24px 0 38px;
+  color:var(--muted);
+  font-size:13px;
+}
+
+@media(max-width:650px) {
+  .cols {
+    grid-template-columns:1fr;
+  }
+
+  .project {
+    padding:20px;
+  }
+
+  .stats {
+    grid-template-columns:1fr 1fr;
+  }
+}
 </style>
 </head>
+
 <body>
+
 <header>
   <div class="wrap">
     <div class="eyebrow">GIS · Remote Sensing · Urban Sustainability</div>
+
     <h1>Spatial Analysis &amp; Urban Environments</h1>
-    <p>An academic project portfolio presenting field-based campus mapping and geospatial analysis of urban land-cover change using open geospatial tools and satellite-derived datasets.</p>
-    <div class="meta">MRINALINI MENON &nbsp;·&nbsp; MASTER OF PUBLIC POLICY, IIT TIRUPATI</div>
+
+    <p>
+      An academic project portfolio presenting field-based campus mapping
+      and geospatial analysis of urban land-cover change using open
+      geospatial tools and satellite-derived datasets.
+    </p>
+
+    <div class="meta">
+      MRINALINI MENON &nbsp;·&nbsp; MASTER OF PUBLIC POLICY, IIT TIRUPATI
+    </div>
   </div>
 </header>
 
 <main class="wrap">
+
   <section class="intro">
     <h2>Selected projects</h2>
-    <p class="muted">These projects combine spatial data collection, GIS processing, interactive web mapping and the interpretation of urban environmental patterns.</p>
+    <p class="muted">
+      These projects combine spatial data collection, GIS processing,
+      interactive web mapping and the interpretation of urban
+      environmental patterns.
+    </p>
   </section>
 
+  <!-- PROJECT 01 -->
+
   <section class="project">
+
     <div class="project-head">
       <div>
         <div class="number">PROJECT 01 · FIELD DATA &amp; WEB MAPPING</div>
+
         <h3>Spatial Mapping of Waste Bins at IIT Tirupati</h3>
-        <p class="muted">An interactive spatial inventory of waste-bin observations across the IIT Tirupati campus.</p>
+
+        <p class="muted">
+          An interactive spatial inventory of waste-bin observations
+          across the IIT Tirupati campus.
+        </p>
       </div>
     </div>
+
     <div class="tagrow">
-      <span class="tag">QField</span><span class="tag">GeoPackage</span><span class="tag">GeoPandas</span><span class="tag">Python</span><span class="tag">Folium</span>
+      <span class="tag">QField</span>
+      <span class="tag">GeoPackage</span>
+      <span class="tag">GeoPandas</span>
+      <span class="tag">Python</span>
+      <span class="tag">Folium</span>
     </div>
-    <a class="button" href="IIT_Tirupati_Wastebins.html" target="_blank" rel="noopener">Open interactive waste-bin map ↗</a>
+
+    <!-- UPDATED PROJECT LINK -->
+    <a class="button" href="wastebin-project.html">
+      View Project Explanation &amp; Interactive Map ↗
+    </a>
 
     <div class="cols">
+
       <div class="panel">
         <h4>Objective &amp; study area</h4>
-        <p>The exercise documents the geographical distribution of waste-bin observations within the IIT Tirupati campus and presents the collected information through an interactive web map.</p>
+
+        <p>
+          The exercise documents the geographical distribution of
+          waste-bin observations within the IIT Tirupati campus and
+          presents the collected information through an interactive
+          web map.
+        </p>
+
         <h4>Data collection</h4>
+
         <ul>
           <li>Field observations collected and stored using QField.</li>
           <li>GeoPackage point layer: <code>notes_point</code>.</li>
           <li>Photo-attachment layer: <code>notes_attachments</code>.</li>
-          <li>41 point observations and 39 photo records were present in the notebook inputs.</li>
+          <li>41 point observations and 39 photo records were present
+          in the notebook inputs.</li>
         </ul>
       </div>
+
       <div class="panel">
         <h4>Methodology</h4>
+
         <ul>
           <li>Read the point and attachment layers using GeoPandas.</li>
           <li>Reprojected point geometries to EPSG:4326 for web mapping.</li>
           <li>Matched photo records to observations through note UUIDs.</li>
-          <li>Created Folium markers with observation titles, field notes and available photographs in pop-ups.</li>
-          <li>Used Esri World Imagery as the basemap and fitted the map to the observation extent.</li>
+          <li>Created Folium markers with observation titles, field notes
+          and available photographs in pop-ups.</li>
+          <li>Used Esri World Imagery as the basemap and fitted the map
+          to the observation extent.</li>
         </ul>
       </div>
+
     </div>
-    <div class="note"><strong>Interpretive scope:</strong> This map visualises the recorded observations. The number of observations should not be interpreted as a verified count of every waste bin on campus unless completeness of the field survey has been independently established.</div>
+
+    <div class="note">
+      <strong>Interpretive scope:</strong>
+      This map visualises the recorded observations. The number of
+      observations should not be interpreted as a verified count of
+      every waste bin on campus unless completeness of the field survey
+      has been independently established.
+    </div>
+
   </section>
 
+  <!-- PROJECT 02 -->
+
   <section class="project">
-    <div class="number">PROJECT 02 · REMOTE SENSING &amp; TEMPORAL ANALYSIS</div>
-    <h3>Trivandrum Urban Land Cover Change (2018–2025)</h3>
-    <p class="muted">A year-by-year assessment of built-up land and tree-cover classes within Thiruvananthapuram Corporation, using Google Earth Engine and the Dynamic World dataset.</p>
-    <div class="tagrow">
-      <span class="tag">Google Earth Engine</span><span class="tag">Dynamic World V1</span><span class="tag">GeoPandas</span><span class="tag">geemap</span><span class="tag">Folium</span><span class="tag">Python</span>
+
+    <div class="number">
+      PROJECT 02 · REMOTE SENSING &amp; TEMPORAL ANALYSIS
     </div>
-    <a class="button" href="Thiruvananthapuram_Interactive_Landcover.html" target="_blank" rel="noopener">Open interactive land-cover map ↗</a>
+
+    <h3>Trivandrum Urban Land Cover Change (2018–2025)</h3>
+
+    <p class="muted">
+      A year-by-year assessment of built-up land and tree-cover classes
+      within Thiruvananthapuram Corporation, using Google Earth Engine
+      and the Dynamic World dataset.
+    </p>
+
+    <div class="tagrow">
+      <span class="tag">Google Earth Engine</span>
+      <span class="tag">Dynamic World V1</span>
+      <span class="tag">GeoPandas</span>
+      <span class="tag">geemap</span>
+      <span class="tag">Folium</span>
+      <span class="tag">Python</span>
+    </div>
+
+    <!-- UPDATED PROJECT LINK -->
+    <a class="button" href="thiruvananthapuram-project.html">
+      View Project Explanation &amp; Interactive Map ↗
+    </a>
 
     <div class="cols">
+
       <div class="panel">
         <h4>Objective &amp; study area</h4>
-        <p>The project examines changes in the mapped built-up and tree-cover classes between 2018 and 2025 within the Thiruvananthapuram Corporation boundary.</p>
+
+        <p>
+          The project examines changes in the mapped built-up and
+          tree-cover classes between 2018 and 2025 within the
+          Thiruvananthapuram Corporation boundary.
+        </p>
+
         <h4>Data &amp; classification</h4>
+
         <ul>
-          <li>Municipal boundary selected from an urban local body GeoJSON dataset.</li>
+          <li>Municipal boundary selected from an urban local body
+          GeoJSON dataset.</li>
           <li>Dynamic World V1 image collection in Google Earth Engine.</li>
-          <li>515 images were returned by the collection filter for the study area and date range.</li>
+          <li>515 images were returned by the collection filter for
+          the study area and date range.</li>
           <li>Annual modal label composites were generated for 2018–2025.</li>
-          <li>Dynamic World label 6 was used for built-up and label 1 for trees.</li>
+          <li>Dynamic World label 6 was used for built-up and label 1
+          for trees.</li>
         </ul>
       </div>
+
       <div class="panel">
         <h4>Analytical workflow</h4>
+
         <ul>
-          <li>Filtered the image collection by the Corporation boundary and dates.</li>
+          <li>Filtered the image collection by the Corporation boundary
+          and dates.</li>
           <li>Generated eight annual modal land-cover composites.</li>
           <li>Extracted built-up and tree masks from each annual composite.</li>
-          <li>Estimated class areas using pixel area, reduced over the municipal boundary at 10 m scale.</li>
+          <li>Estimated class areas using pixel area, reduced over the
+          municipal boundary at 10 m scale.</li>
           <li>Compared 2018 and 2025 class masks to map spatial change.</li>
-          <li>Built an interactive Folium map with a year slider, annual layers, satellite basemap and municipal boundary.</li>
+          <li>Built an interactive Folium map with a year slider,
+          annual layers, satellite basemap and municipal boundary.</li>
         </ul>
       </div>
+
     </div>
 
     <h4>Key findings: 2018–2025</h4>
+
     <div class="stats">
-      <div class="stat"><strong>+12.43 km²</strong><span>Net increase in mapped built-up area · +7.87%</span></div>
-      <div class="stat"><strong>−10.87 km²</strong><span>Net decrease in mapped tree-cover area · −24.82%</span></div>
+
+      <div class="stat">
+        <strong>+12.43 km²</strong>
+        <span>Net increase in mapped built-up area · +7.87%</span>
+      </div>
+
+      <div class="stat">
+        <strong>−10.87 km²</strong>
+        <span>Net decrease in mapped tree-cover area · −24.82%</span>
+      </div>
+
     </div>
+
     <table>
-      <thead><tr><th>Class</th><th>2018</th><th>2025</th><th>Net change</th></tr></thead>
+      <thead>
+        <tr>
+          <th>Class</th>
+          <th>2018</th>
+          <th>2025</th>
+          <th>Net change</th>
+        </tr>
+      </thead>
+
       <tbody>
-        <tr><td>Built-up area</td><td>157.83 km²</td><td>170.25 km²</td><td>+12.43 km²</td></tr>
-        <tr><td>Tree cover</td><td>43.79 km²</td><td>32.92 km²</td><td>−10.87 km²</td></tr>
+        <tr>
+          <td>Built-up area</td>
+          <td>157.83 km²</td>
+          <td>170.25 km²</td>
+          <td>+12.43 km²</td>
+        </tr>
+
+        <tr>
+          <td>Tree cover</td>
+          <td>43.79 km²</td>
+          <td>32.92 km²</td>
+          <td>−10.87 km²</td>
+        </tr>
       </tbody>
     </table>
-    <p>The annual estimates show an overall increase in the area mapped as built-up and a decline in the area mapped as tree cover across the study period. The notebook's time-series interpretation identifies stronger built-up expansion between 2021 and 2023, while tree-cover estimates reach their lowest levels in 2023–2024 before a small increase in 2025.</p>
-    <div class="note"><strong>Methodological note:</strong> These figures are class-area estimates derived from annual modal Dynamic World labels, not field-verified measurements of construction or tree-canopy change. Classification uncertainty, image availability and the use of a modal annual composite should be considered when interpreting the results.</div>
+
+    <p>
+      The annual estimates show an overall increase in the area mapped
+      as built-up and a decline in the area mapped as tree cover across
+      the study period. The notebook's time-series interpretation
+      identifies stronger built-up expansion between 2021 and 2023,
+      while tree-cover estimates reach their lowest levels in 2023–2024
+      before a small increase in 2025.
+    </p>
+
+    <div class="note">
+      <strong>Methodological note:</strong>
+      These figures are class-area estimates derived from annual modal
+      Dynamic World labels, not field-verified measurements of
+      construction or tree-canopy change. Classification uncertainty,
+      image availability and the use of a modal annual composite should
+      be considered when interpreting the results.
+    </div>
+
   </section>
 
   <section class="intro">
     <h2>Tools and methods</h2>
-    <p class="muted">QField · GeoPackage · GeoPandas · Python · Folium · Google Earth Engine · Dynamic World V1 · geemap · Esri World Imagery</p>
+
+    <p class="muted">
+      QField · GeoPackage · GeoPandas · Python · Folium ·
+      Google Earth Engine · Dynamic World V1 · geemap ·
+      Esri World Imagery
+    </p>
   </section>
+
 </main>
-<footer><div class="wrap">Spatial Analysis Portfolio · Mrinalini Menon · IIT Tirupati</div></footer>
+
+<footer>
+  <div class="wrap">
+    Spatial Analysis Portfolio · Mrinalini Menon · IIT Tirupati
+  </div>
+</footer>
+
 </body>
 </html>
+
